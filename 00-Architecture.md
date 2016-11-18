@@ -57,7 +57,7 @@ They handle the logic for each routes, and each one is linked to a particular re
 
 ### Models
 
-Each Model is the representation of a resource in MongoDB, along with some helpers like serialisation function.
+Each Model is the representation of a resource in MongoDB, along with some helpers like the serialisation function.
 
 ### Routes
 
@@ -65,18 +65,18 @@ Each file in the Route directory contains a path, a method along with validators
 
 ### Services
 
-Services represent the wrapper around channels (Messenger, Kik,...). They implements various functions called by the Controllers at specific points.
+Services represent the wrapper around channels (Messenger, Kik,...). They implement various functions called by the Controllers at specific points.
 
 Here's the list of the Services currently supported:
 * [Kik]()
 * [Messenger]()
 * [Slack]()
 
-If you like to add a channel, you can find guidelines here: [add my channel]()
+If you'd like to add a channel, you can find guidelines here: [add my channel]()
 
 ### Validators
 
-Validators are called by the route, to ensure that the data received by the requests match those expected. If so, the request continue to the Controller handler. If not, an error is returned,
+Validators are called by the route, to ensure that the data received by the requests match those expected. If so, the request continues to the Controller handler. If not, an error is returned,
 
 ### Utils
 
