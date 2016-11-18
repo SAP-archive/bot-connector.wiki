@@ -68,11 +68,11 @@ Each file in the Route directory contains a path, a method along with validators
 Services represent the wrapper around channels (Messenger, Kik,...). They implement various functions called by the Controllers at specific points.
 
 Here's the list of the Services currently supported:
-* [Kik]()
-* [Messenger]()
-* [Slack]()
+* [Kik](https://github.com/RecastAI/bot-connector/wiki/Channel---Kik)
+* [Messenger](https://github.com/RecastAI/bot-connector/wiki/Channel---Messenger)
+* [Slack](https://github.com/RecastAI/bot-connector/wiki/Channel---Slack)
 
-If you'd like to add a channel, you can find guidelines here: [add my channel]()
+If you'd like to add a channel, you can find guidelines here: [add my channel](https://github.com/RecastAI/bot-connector/wiki/01---Add-a-channel)
 
 ### Validators
 
