@@ -1,10 +1,10 @@
 ## Set up your Kik account
 
-* Log in to your Kik application on your phone
-* Just follow the steps on the kik app, to create your account
-* Go on this link https://dev.kik.com/#/home, you will find the code you need to scan to have access right to your bot
-* Take your phone go on "Setting" > "Your Kik code" and use the picture icone to scan the code of your browser.
-* Go on the page Configuration and copy your API Key
+* Log into Kik on your phone
+* Follow the steps on the Kik app to create your account
+* Go on this page https://dev.kik.com/#/home to find the code you need to scan to have access to your bot
+* Go to "Setting" > "Your Kik code" on your phone and use the picture icon to scan the code of your browser.
+* Go on the Configuration page and copy your API Key
 
 ###ADD IMAGE
 
@@ -12,12 +12,12 @@
 
 #### Ngrok
 
-* Download on your computer the appropriate version of [Ngrok](https://ngrok.com/download)
+* Download the appropriate version of [Ngrok](https://ngrok.com/download) on your computer
 * Open a new tab in your terminal:
 ```
 ./ngrok http 8080
 ```
-* Copy past the ``` https://*******ngrok.io``` you get, you will need it for the next step
+* Copy and paste the ``` https://*******ngrok.io``` you get, you will need it for the next step
 * Leave your Ngrok serveur running
 
 ## Start Connector in local
@@ -35,7 +35,7 @@ $ yarn start-dev
 $ curl -X POST "http://localhost:8080/bots/" --data "url=YOUR_NGROK_URL"
 ```
 
-* Create you channel
+* Create your channel
 ```bash
 $ curl -X  POST \
   --data "slug=YOUR_BOT_SLUG" --data "isActivated=true" --data "type=kik" \
