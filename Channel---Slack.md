@@ -4,7 +4,8 @@
 * Create a new bot and follow the procedure
 * That's it, you can now get the code located in the API Token field!
 
-###ADD IMAGE SLACK
+[Slack]: https://raw.githubusercontent.com/RecastAI/bot-connector/master/resources/slack/slack.jpg "Slack you page"
+![alt text][Slack]
 
 ## Start your bot in local
 
