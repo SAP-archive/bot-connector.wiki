@@ -2,7 +2,7 @@
 
 If you want to add a new channel to Connector, you're in the right place!
 
-To add a channel you need to follow some simple rule.
+To add a channel:
 * your file must be in ```src/services```
 * the name of your file must be ```nameOfChannel.service.js```
 * your service must inherit from Template.service.js, as follows:
@@ -14,7 +14,7 @@ export default class nameOfYourChannelService extends ServiceTemplate {
 }
 ```
 
-A good starting point is to look at the already existing channels.
+A good starting point is to look at the existing channels.
 
 ### Functions
 
@@ -63,11 +63,11 @@ export default class ServiceTemplate {
 Each function is called at a specific time in the Connector flow.
 There are two categories of functions:
 * **Primary functions**: those are required. If you don't implement them, your Service won't work.
-* **Secondary functions**: those are functions that you may need to implement, depending of the channel you're creating on.
+* **Secondary functions**: those are functions that you may need to implement, depending of the channel you're working on.
 
 #### Primary functions
 * ```parseChannelMessage``` parse the incoming message of the channel to shape it in the Connector format.
-* ```extractOptions``` extract the information we need to reply the message (chatId, id, senderid, ect).
+* ```extractOptions``` extract the information we need to get back in the message (chatId, id, senderid, ect).
 * ```formatMessage``` format the message according to the channel it will be sent to
 * ```sendMessage``` send the message to the channel
 
@@ -87,4 +87,4 @@ There are two categories of functions:
 * Cisco Spark
 * Twilio
 * Telegram
-* and all the channel you can think of :+1: 
+* and every other you can think of! :+1: 
