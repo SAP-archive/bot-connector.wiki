@@ -33,7 +33,7 @@ $ yarn start-dev
 $ curl -X POST "http://localhost:8080/bots/" --data "url=YOUR_NGROK_URL"
 ```
 
-* Create you channel
+* Create your channel
 ```bash
 $ curl -X  POST \
   --data "slug=YOUR_BOT_SLUG" --data "isActivated=true" --data "type=kik" \
