@@ -1,4 +1,4 @@
-# Set up your Slack account
+## Set up your Slack account
 
 * Go to https://YOUR_ORGANISATION.slack.com/services/new/bot (replace it with the name of your team)
 * Create a new bot and follow the procedure
