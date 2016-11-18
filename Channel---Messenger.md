@@ -43,7 +43,7 @@ $ yarn start-dev
 
 * Create your bot
 ```bash
-$ curl -X POST "http://localhost:8080/bots/" --data "url=YOUR_NGROK_URL"
+$ curl -X POST "http://localhost:8080/bots/" --data "url=YOUR_BOT_URL"
 ```
 
 * Create you channel
