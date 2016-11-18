@@ -1,4 +1,4 @@
-# Adding a channel to bot connector
+# Add a channel to Connector
 
 If you want to add a new channel to Connector, you're in the right place!
 
@@ -62,8 +62,8 @@ export default class ServiceTemplate {
 
 Each function is called at a specific time in the Connector flow.
 There are two categories of functions:
-* Primary functions: those are required. If you don't implement them, your Service won't work.
-* Secondary functions: those are functions that you may need to implement, depending of the channel you're creating on.
+* **Primary functions**: those are required. If you don't implement them, your Service won't work.
+* **Secondary functions**: those are functions that you may need to implement, depending of the channel you're creating on.
 
 #### Primary functions
 * ```parseChannelMessage``` parse the incoming message of the channel to shape it in the Connector format.
