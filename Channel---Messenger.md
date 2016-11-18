@@ -68,7 +68,7 @@ $ curl -X  POST \
 
 * go back to the Facebook Developer page and add a new webhook.
 
-#ADD IMAGE
+[webhook]: https://raw.githubusercontent.com/RecastAI/bot-connector/master/resources/messenger/messenger.jpg "Webhook page"
 ![alt text][webhook]
 
 * Subscribe your page to the webhook you just created.
