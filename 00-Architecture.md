@@ -1,4 +1,4 @@
-# Architecture of connector
+# Connector's architecture
 
 ## Presentation:
 ```bash
