@@ -11,7 +11,7 @@ Start by [creating your page](https://www.facebook.com/pages/create/?ref_type=lo
 [facebook-set-up]: https://raw.githubusercontent.com/RecastAI/bot-messenger/master/ressources/S%C3%A9lection_022.png "Steup of your page"
 ![alt text][facebook-set-up]
 
-## Set up your facebook account
+## Set up your Facebook account
 
 * Log on to your Facebook Developers account
 * Create a new Facebook app
