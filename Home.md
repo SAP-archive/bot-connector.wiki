@@ -11,8 +11,8 @@ You can find the Connector's documentation [here]().
 ## Supported Channels
 
 Connector supports the following channels:
-* [Kik]()
-* [Slack]()
-* [Messenger]()
+* [Kik](https://github.com/RecastAI/bot-connector/wiki/Channel---Kik)
+* [Slack](https://github.com/RecastAI/bot-connector/wiki/Channel---Slack)
+* [Messenger](https://github.com/RecastAI/bot-connector/wiki/Channel---Messenger)
 
-More will be added, and you can [contribute]() if you want to!
+More will be added, and you can [contribute](https://github.com/RecastAI/bot-connector/blob/master/CONTRIBUTING.md) if you want to!
