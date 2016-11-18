@@ -6,7 +6,8 @@
 * Go to "Setting" > "Your Kik code" on your phone and use the picture icon to scan the code of your browser.
 * Go on the Configuration page and copy your API Key
 
-###ADD IMAGE
+[Kik]: https://raw.githubusercontent.com/RecastAI/bot-connector/master/resources/kik/kik.png "Kik you page"
+![alt text][Kik]
 
 ## Start your bot in local
 
