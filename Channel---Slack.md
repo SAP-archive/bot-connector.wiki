@@ -59,7 +59,7 @@ $ curl -X  POST \
  
    app.post('/', (req, res) => {
      const conversationId = req.body.message.conversation
-       const message = [{
+       const messages = [{
          type: 'text',
          content: 'my first message',
        }]
