@@ -62,7 +62,7 @@ A small example of bot:
  
    app.post('/', (req, res) => {
      const conversationId = req.body.message.conversation
-       const message = [{
+       const messages = [{
          type: 'text',
          content: 'my first message',
        }]
