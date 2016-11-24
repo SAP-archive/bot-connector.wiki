@@ -1,7 +1,5 @@
 # Add a channel to Connector
 
-If you want to add a new channel to Connector, you're in the right place!
-
 To add a channel:
 * your file must be in ```src/services```
 * the name of your file must be ```nameOfChannel.service.js```
