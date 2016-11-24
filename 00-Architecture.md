@@ -80,4 +80,4 @@ Validators are called by the route, to ensure that the data received by the requ
 
 ### Utils
 
-The utils folder contains various tools, like a Logger, the Errors the Connector can returned, and so on.
+The utils folder contains various tools, like a Logger, the Errors the Connector can return, and so on.
