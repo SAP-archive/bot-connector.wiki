@@ -71,8 +71,8 @@ There are two categories of functions:
 
 #### Secondary functions
 * ```beforePipeline``` is called when a message is received from the channel, before processing the message
-* ```checkSecurity``` check that the message is coming from the channel
-* ```checkParamsValidity``` check parameters are validity when sending a message
+* ```checkSecurity``` checks that the message is coming from the channel
+* ```checkParamsValidity``` checks parameters validity when sending a message
 * ```onLaunch``` is called when the connector is launched
 * ```onChannelCreate``` is called when a channel is created
 * ```onChannelUpdate``` is called when a channel is updated
