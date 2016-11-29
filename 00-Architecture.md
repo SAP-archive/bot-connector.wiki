@@ -1,4 +1,4 @@
-# Connector's architecture
+# Bot Connector's architecture
 
 ## Presentation:
 ```bash
