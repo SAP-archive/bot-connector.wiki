@@ -37,7 +37,7 @@ $ curl -X POST "http://localhost:8080/bots/" --data "url=YOUR_BOT_URL"
 * Create your channel
 ```bash
 $ curl -X  POST \
-  --data "slug=YOUR_BOT_SLUG" --data "isActivated=true" --data "type=kik" \
+  --data "slug=YOUR_BOT_SLUG" --data "isActivated=true" --data "type=slack" \
   --data "token=YOUR_SLACK_TOKEN" "http://localhost:8080/bots/:bot_id/channels"
 ```
 
