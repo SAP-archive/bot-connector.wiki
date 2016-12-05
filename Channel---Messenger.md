@@ -49,7 +49,7 @@ $ curl -X POST "http://localhost:8080/bots/" --data "url=YOUR_BOT_URL"
 * Create you channel
 ```bash
 $ curl -X  POST \
-  --data "slug=YOUR_BOT_SLUG" --data "isActivated=true" --data "type=messenger" \
+  --data "slug=YOUR_CHANNEL_SLUG" --data "isActivated=true" --data "type=messenger" \
   --data "apiKey=YOUR_API_KEY" --data "webhook=YOUR_NGROK_URL" --data "token=YOUR_MESSENGER_TOKEN" \
   "http://localhost:8080/bots/:bot_id/channels"
 ```
