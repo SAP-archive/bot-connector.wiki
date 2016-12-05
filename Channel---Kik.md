@@ -39,7 +39,7 @@ $ curl -X POST "http://localhost:8080/bots/" --data "url=Bot_url"
 * Create your channel
 ```bash
 $ curl -X  POST \
-  --data "slug=YOUR_BOT_SLUG" --data "isActivated=true" --data "type=kik" \
+  --data "slug=YOUR_CHANNEL_SLUG" --data "isActivated=true" --data "type=kik" \
   --data "apiKey=YOUR_API_KEY" --data "webhook=YOUR_NGROK_URL" --data "userName=YOUR_BOT_NAME" \
   "http://localhost:8080/bots/:bot_id/channels"
 ```
