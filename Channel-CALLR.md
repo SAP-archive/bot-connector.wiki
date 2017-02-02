@@ -1,10 +1,10 @@
-## Set up your Callr account
+## Set up your CALLR account
 
 
-* Sign up on the Callr website with either your Linkedin or your email account.
+* Sign up on the CALLR website with either your Linkedin or your email account.
 [Kik]: https://cdn.recast.ai/bot-connector/callrStep.png "Kik you page"
 ![alt text][Kik]
-* The Callr service will then provide you with the user name and password which you'll need to use its service.
+* The CALLR service will then provide you with the user name and password which you'll need to use its service.
 
 ## Start your bot in local
 
