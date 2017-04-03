@@ -60,24 +60,24 @@ A small example of bot:
  
    /* Get the request from the connector */
  
-   app.post('/', (req, res) => {
-     const conversationId = req.body.message.conversation
-       const messages = [{
-         type: 'text',
-         content: 'my first message',
-       }]
+ app.post('/', (req, res) => {
+   const conversationId = req.body.message.conversation
+   const messages = [{
+     type: 'text',
+     content: 'my first message',
+   }]
  
-     /* Send the message back to the connector */
-     request.post(`${config.url}/connectors/${config.connectorId}/conversations/${conversationId}/messages`)
-       .send({ messages, senderId: req.body.senderId })
-       .end((err, res) => {
-         if (err) {
-           console.log(err)
-         } else {
-           console.log(res)
-         }
-       })
-   })
+   /* Send the message back to the connector */
+   request.post(`${config.url}/connectors/${config.connectorId}/conversations/${conversationId}/messages`)
+     .send({ messages, senderId: req.body.senderId })
+     .end((err, res) => {
+       if (err) {
+         console.log(err)
+       } else {
+         console.log(res)
+       }
+     })
+ })
  
  app.listen(app.get('port'), () => {
    console.log('Our bot is running on port', app.get('port'))
