@@ -14,6 +14,8 @@ export default class nameOfYourChannelService extends ServiceTemplate {
 
 A good starting point is to look at the existing channels.
 
+You can also find more information [here](https://blog.recast.ai/new-channel-bc/).
+
 ### Functions
 
 The Service template, in ```src/services/Template.service.js```, contains all the functions you need to implement.
