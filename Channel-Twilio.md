@@ -4,21 +4,21 @@
 
 ### Get your account credentials
 
-Get your **Account SID** and **Auth Token** from your [Twilio dashboard](https://www.twilio.com/console) to fill the form below.
+Get your **Account SID** and **Auth Token** from your [Twilio dashboard](https://www.twilio.com/console) to create your channel.
 ![Get Credentials](https://cdn.recast.ai/man/recast-ai-twillio-4.png)
 
 ### Get a phone number
 
 Go on the [*Phone Numbers*](https://www.twilio.com/console/phone-numbers/incoming) section of the console. Create a phone number if you don\'t already have one by clicking on the **+** sign.
 ![Setup Phone Number](https://cdn.recast.ai/man/recast-ai-twillio-3.png)
-Fill the form below with this **phone number**.
+Get your **phone number**, you will need it to create your channel.
 
 ### Create your messaging service
 
 Go on the [*Programmable SMS* > *Messaging Services*](https://www.twilio.com/console/sms/services) section of the console, and create a new messaging service by clicking on the **+** sign.
 Name it and choose the **Chat Bot/Interactive 2-Way** use case
 ![Create Messaging Service](https://cdn.recast.ai/man/recast-ai-twillio-1.png)
-Once done, pick the **Service SID** to fill the form below.
+Once done, pick the **Service SID**, you will need it later to create your channel.
 
 ### Setup your phone number
 
