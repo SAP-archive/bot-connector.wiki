@@ -3,9 +3,32 @@
 ## Setup your Telegram account
 
 * Connect
+
 Download the client for your OS on the [Telegram website](https://telegram.org).
 Launch Telegram and create a new account :
 ![telegram signup](https://cdn.recast.ai/man/recast-ai-telegram-step-1.png)
+
+* Search for BotFather and start talking
+
+On the left panel search for **BotFather**.
+![telegram search](https://cdn.recast.ai/man/recast-ai-telegram-step-2.png)
+
+* Ask the BotFather to create your new bot
+
+Ask BotFather to create your bot by typing the command `/newbot` in the conversation panel.
+![telegram search](https://cdn.recast.ai/man/recast-ai-telegram-step-3.png)
+Answer every question directly in the chat to configure your bot.
+![telegram search](https://cdn.recast.ai/man/recast-ai-telegram-step-4.png)
+
+* Ask for your token
+
+Ask BotFather to get your token by typing the command `/token` in the conversation panel.
+![telegram search](https://cdn.recast.ai/man/recast-ai-telegram-step-5.png)
+
+* Paste your token on the field below
+
+Copy your **token**, you will need it to create your channel.
+![telegram search](https://cdn.recast.ai/man/recast-ai-telegram-step-6.png)
 
 ## Start Connector in local
 
