@@ -1,13 +1,26 @@
 ## Set up your Kik account
 
-* Log into Kik on your phone
-* Follow the steps on the Kik app to create your account
-* Go on this page https://dev.kik.com/#/home to find the code you need to scan to have access to your bot
-* Go to "Setting" > "Your Kik code" on your phone and use the picture icon to scan the code of your browser.
-* Go on the Configuration page and copy your API Key
+### Install Kik on your phone
 
-[Kik]: https://raw.githubusercontent.com/RecastAI/bot-connector/master/resources/kik/kik.png "Kik you page"
-![alt text][Kik]
+Download Kik from the App store or Googleplay store, depending on your device.
+Follow the procedure to create your account if you don\'t already have one.
+
+### Scan the code
+
+Scan the code that appears on your Kik app by following [this link](https://dev.kik.com).
+![Scan Code Kik](https://cdn.recast.ai/man/recast-ai-kik-3.png)
+Log in to your dashboard using *Botsworth*.
+
+### Create your bot
+
+Converse with *Botsworth* to create a new bot. He will guide you through each step.
+![Bot Creation Kik](https://cdn.recast.ai/man/recast-ai-kik-1.png)
+
+### Get your bot name and your API key
+
+On your computer, go to the Configuration tab to see the settings of your freshly created bot.
+![Bot Creation Kik](https://cdn.recast.ai/man/recast-ai-kik-2.png)
+You can now paste your **username** and your **API Key** in the form below.
 
 ## Start your bot in local
 
