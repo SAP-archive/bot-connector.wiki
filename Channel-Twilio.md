@@ -1,5 +1,31 @@
 # Twilio
 
+## Setup your Twilio account
+
+### Get your account credentials
+
+Get your **Account SID** and **Auth Token** from your [Twilio dashboard](https://www.twilio.com/console) to fill the form below.
+![Get Credentials](https://cdn.recast.ai/man/recast-ai-twillio-4.png)
+
+### Get a phone number
+
+Go on the [*Phone Numbers*](https://www.twilio.com/console/phone-numbers/incoming) section of the console. Create a phone number if you don\'t already have one by clicking on the **+** sign.
+![Setup Phone Number](https://cdn.recast.ai/man/recast-ai-twillio-3.png)
+Fill the form below with this **phone number**.
+
+### Create your messaging service
+
+Go on the [*Programmable SMS* > *Messaging Services*](https://www.twilio.com/console/sms/services) section of the console, and create a new messaging service by clicking on the **+** sign.
+Name it and choose the **Chat Bot/Interactive 2-Way** use case
+![Create Messaging Service](https://cdn.recast.ai/man/recast-ai-twillio-1.png)
+Once done, pick the **Service SID** to fill the form below.
+
+### Setup your phone number
+
+Go back on the [*Phone Numbers*](https://www.twilio.com/console/phone-numbers/incoming) section and select your bot phone number.
+![Setup Phone Number](https://cdn.recast.ai/man/recast-ai-twillio-3.png)
+In the **Messaging** configuration section, set the **Configure with** block to **Messaging Service** and fill the **Messaging Service** block with the name of the service you\'ve created in the previous step.
+![Setup Phone Number](https://cdn.recast.ai/man/recast-ai-twillio-2.png)
 
 ## Start Connector in local
 
