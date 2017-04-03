@@ -1,10 +1,19 @@
-## Set up your CALLR account
+## Setup your CALLR account
 
+### Create a CALLR channel
 
-* Sign up on the CALLR website with either your Linkedin or your email account.
-[Kik]: https://cdn.recast.ai/bot-connector/callrStep.png "Kik you page"
-![alt text][Kik]
-* The CALLR service will then provide you with the user name and password which you'll need to use its service.
+Create a new app on CALLR with this <a href="https://callr.com/?utm_source=recastai&utm_medium=partner&utm_campaign=botconnector&utm_content=stepbystep" target="_blank">link</a>.
+Click on « Sign up » to make an account on the website and follow the steps.
+![Callr channel credentials](https://cdn.recast.ai/man/recast-ai-callr-step-1.png)'
+
+### Get your credentials
+
+Once you have signed up, you will receive your credentials by mail. Copy your **username** and **password**, you will need it later.
+![Callr channel credentials](https://cdn.recast.ai/man/recast-ai-callr-step-4.png)
+
+### Activate your account
+
+Don’t forget to validate your CALLR account <a href="https://thecallr.com/s/" target="_blank">here</a>. Validation is necessary to enable SMS sending.
 
 ## Start your bot in local
 
