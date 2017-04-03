@@ -1,35 +1,40 @@
 ## Set up your Facebook page
 
-Start by [creating your page](https://www.facebook.com/pages/create/?ref_type=logout_gear).
+### Create a Facebook page
 
- [facebook]: https://raw.githubusercontent.com/RecastAI/bot-messenger/master/ressources/S%C3%A9lection_021.png "Creating you page"
-![alt text][facebook]
+Create a new Facebook page using <a href="https://www.facebook.com/bookmarks/pages" target="_blank">this link</a>.
+![facebook page creation](https://cdn.recast.ai/man/recast-ai-messenger-0.png)
 
-* Choose the category of your page
-* Fill out the Facebook requirements step by step
+### Create a Facebook app
 
-[facebook-set-up]: https://raw.githubusercontent.com/RecastAI/bot-messenger/master/ressources/S%C3%A9lection_022.png "Steup of your page"
-![alt text][facebook-set-up]
+Create a new Facebook app using <a href="https://developers.facebook.com/" target="_blank">this link</a>.
+![facebook page creation](https://cdn.recast.ai/man/recast-ai-messenger-8.png)
 
-## Set up your Facebook account
+### Get your page token
 
-* Log on to your Facebook Developers account
-* Create a new Facebook app
+On the left menu, add a new product and select Messenger.
+![facebook page creation](https://cdn.recast.ai/man/recast-ai-messenger-10.png)
+Select your Facebook page and copy the token:
+![facebook page creation](https://cdn.recast.ai/man/recast-ai-messenger-4.png)
+Copy the **Page token**, you will need it later to create your channel.
 
-[facebook-first]: https://raw.githubusercontent.com/RecastAI/bot-messenger/master/ressources/S%C3%A9lection_028.png "first page"
-![alt text][facebook-first]
+### Get your App Secret
 
-* Get your app secret and ID from the [Dashboard](https://developers.facebook.com/apps/258158857911674/dashboard/)
+Go on the dashboard tab, show and copy your App secret.
+![facebook page creation](https://cdn.recast.ai/man/recast-ai-messenger-7.png)
+Create your channel with the **App Secret** and the **Page Token**.
 
-[facebook-app]: https://raw.githubusercontent.com/RecastAI/bot-messenger/master/ressources/S%C3%A9lection_025.png  "Creating you page"
+### Set the Facebook callback URL
 
-![alt text][facebook-app]
+Now go on the Messenger menu and click on the **Setup Webhook** button.
+![find facebook config webhook](https://cdn.recast.ai/man/recast-ai-messenger-9.png)
+Set the Callback Url and the Verify Token with the ones we provide.
+![find facebook config webhook](https://cdn.recast.ai/man/recast-ai-messenger-2.png)
 
-* Get your page Token on [Messenger](https://developers.facebook.com/apps/258158857911674/messenger/).
+### Activate your page
 
-[facebook-pageToken]: https://raw.githubusercontent.com/RecastAI/bot-messenger/master/ressources/S%C3%A9lection_026.png "Creating you page"
-
-![alt text][facebook-pageToken]
+In this webhook section, select your page in the drop down menu, and click on subscribe.
+![fill facebook config webhook](https://cdn.recast.ai/man/recast-ai-messenger-6.png)
 
 ## Start Connector in local
 
