@@ -1,5 +1,11 @@
 # Telegram
 
+## Setup your Telegram account
+
+* Connect
+Download the client for your OS on the [Telegram website](https://telegram.org).
+Launch Telegram and create a new account :
+![telegram signup](https://cdn.recast.ai/man/recast-ai-telegram-step-1.png)
 
 ## Start Connector in local
 
