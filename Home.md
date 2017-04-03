@@ -6,7 +6,7 @@ It provides a higher level API that manages several messaging platforms at once,
 
 ## Documentation
 
-You can find the Bot Connector's documentation [here]().
+You can find the Bot Connector's documentation [here](https://recastai.github.io/bot-connector/).
 
 ## Supported Channels
 
@@ -14,5 +14,8 @@ Bot Connector supports the following channels:
 * [Kik](https://github.com/RecastAI/bot-connector/wiki/Channel---Kik)
 * [Slack](https://github.com/RecastAI/bot-connector/wiki/Channel---Slack)
 * [Messenger](https://github.com/RecastAI/bot-connector/wiki/Channel---Messenger)
+* [Callr](https://github.com/RecastAI/bot-connector/wiki/Channel-CALLR)
+* [Telegram](https://github.com/RecastAI/bot-connector/wiki/Channel-Telegram)
+* [Twilio](https://github.com/RecastAI/bot-connector/wiki/Channel-Twilio)
 
 More will be added, and you can [contribute](https://github.com/RecastAI/bot-connector/blob/master/CONTRIBUTING.md) if you want to!
