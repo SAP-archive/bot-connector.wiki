@@ -69,8 +69,11 @@ Services represent the wrapper around channels (Messenger, Kik,...). They implem
 
 Here's the list of the Services currently supported:
 * [Kik](https://github.com/RecastAI/bot-connector/wiki/Channel---Kik)
-* [Messenger](https://github.com/RecastAI/bot-connector/wiki/Channel---Messenger)
 * [Slack](https://github.com/RecastAI/bot-connector/wiki/Channel---Slack)
+* [Messenger](https://github.com/RecastAI/bot-connector/wiki/Channel---Messenger)
+* [Callr](https://github.com/RecastAI/bot-connector/wiki/Channel-CALLR)
+* [Telegram](https://github.com/RecastAI/bot-connector/wiki/Channel-Telegram)
+* [Twilio](https://github.com/RecastAI/bot-connector/wiki/Channel-Twilio)
 
 If you'd like to add a channel, you can find guidelines here: [add my channel](https://github.com/RecastAI/bot-connector/wiki/01---Add-a-channel)
 
