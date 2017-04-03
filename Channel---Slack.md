@@ -1,11 +1,42 @@
 ## Set up your Slack account
 
-* Go to https://YOUR_ORGANISATION.slack.com/services/new/bot (replace it with the name of your team)
-* Create a new bot and follow the procedure
-* That's it, you can now get the code located in the API Token field!
+### Create a Slack App
 
-[Slack]: https://raw.githubusercontent.com/RecastAI/bot-connector/master/resources/slack/slack.jpg "Slack you page"
-![alt text][Slack]
+Create a new Slack app using <a href="https://api.slack.com/apps" target="_blank">this link</a>.
+![Slack app credentials](https://cdn.recast.ai/man/recast-ai-slack-7.png)
+Fill the form with your **App Name** and your **Development Slack Team** name. If you don\'t have a team yet, <a href="https://slack.com/signin" target="_blank">create one</a>.
+![Slack app credentials](https://cdn.recast.ai/man/recast-ai-slack-6.png)
+
+### Get your credentials
+
+Go to **Settings** > **Basic Information**, scroll down and coy your Client Id and Client Secret available on the _App Credentials_ section.
+![Slack app credentials](https://cdn.recast.ai/man/recast-ai-slack-8.png)
+
+### Add a new bot user
+
+In the **Bot Users** tab, create a new bot user.
+![tabs slack app](https://cdn.recast.ai/man/recast-ai-slack-3.png)
+
+Now you can run your Bot Connector locally, and make a request with your **Client ID** and your **Client Secret** available on the _App Credentials_ section.
+
+### Set the OAuth redirect URL
+
+In the **OAuth & Permission** tab, fill the **Redirect URL** with the **OAuth URL** of your channel.
+![tabs slack app](https://cdn.recast.ai/man/recast-ai-slack-2.png)
+
+### Enable interactive messages
+
+In the **Interactive Messages** tab, enable and fill the **Request URL** with the **Events URL** of your channel.
+![tabs slack app](https://cdn.recast.ai/man/recast-ai-slack-1.png)
+
+### Fill the Events redirect URL
+
+In the **Event Subcription** tab, enable and fill the **Request URL** with the **Events URL** of your channel.
+![tabs slack app](https://cdn.recast.ai/man/recast-ai-slack-4.png)
+Scroll down to the **Subcribe to Bot Events** section, and enable the following events:
+* _message.channels_
+* _message.im_
+![tabs slack app](https://cdn.recast.ai/man/recast-ai-slack-bot-events.png)
 
 ## Start your bot in local
 
