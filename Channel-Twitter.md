@@ -51,7 +51,9 @@ $ curl -X POST "http://localhost:8080/connectors/" --data "url=connector_url"
 * Create your channel
 ```bash
 $ curl -X  POST \
-  --data "slug=YOUR_CHANNEL_SLUG" --data "token=YOUR_CISCO_TOKEN" --data "type=twitter" \
+  --data "slug=YOUR_CHANNEL_SLUG" --data "type=twitter" \
+  --data "consumerKey=TWITTER_CONSUMER_KEY" --data "consumerSecret=TWITTER_CONSUMER_SECRET" \
+  --data "accessToken=TWITTER_ACCESS_TOKEN" --date "accessTokenSecret=TWITTER_ACCESS_TOKEN_SECRET" \
   "http://localhost:8080/connectors/:connector_id/channels"
 ```
 
