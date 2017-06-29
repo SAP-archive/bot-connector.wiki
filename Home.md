@@ -14,6 +14,7 @@ Bot Connector supports the following channels:
 * [Kik](https://github.com/RecastAI/bot-connector/wiki/Channel---Kik)
 * [Slack](https://github.com/RecastAI/bot-connector/wiki/Channel---Slack)
 * [Messenger](https://github.com/RecastAI/bot-connector/wiki/Channel---Messenger)
+* [Microsoft Bot Framework](https://github.com/RecastAI/bot-connector/wiki/Channel-Microsoft-Bot-Framework)
 * [Callr](https://github.com/RecastAI/bot-connector/wiki/Channel-CALLR)
 * [Telegram](https://github.com/RecastAI/bot-connector/wiki/Channel-Telegram)
 * [Twilio](https://github.com/RecastAI/bot-connector/wiki/Channel-Twilio)
