@@ -17,5 +17,6 @@ Bot Connector supports the following channels:
 * [Callr](https://github.com/RecastAI/bot-connector/wiki/Channel-CALLR)
 * [Telegram](https://github.com/RecastAI/bot-connector/wiki/Channel-Telegram)
 * [Twilio](https://github.com/RecastAI/bot-connector/wiki/Channel-Twilio)
+* [Twitter](https://github.com/RecastAI/bot-connector/wiki/Channel-Twitter)
 
 More will be added, and you can [contribute](https://github.com/RecastAI/bot-connector/blob/master/CONTRIBUTING.md) if you want to!
