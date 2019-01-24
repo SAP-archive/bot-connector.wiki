@@ -40,7 +40,7 @@ In this webhook section, select your page in the drop down menu, and click on su
 
 * Clone and install Connector
 ```bash
-$ git clone https://github.com/RecastAI/bot-connector.git
+$ git clone https://github.com/SAPConversationalAI/bot-connector.git
 $ cd bot-connector
 $ yarn install
 $ yarn start-dev
@@ -48,14 +48,14 @@ $ yarn start-dev
 
 * Create your connector
 ```bash
-$ curl -X POST "http://localhost:8080/connectors/" --data "url=connector_url"
+$ curl -X POST "http://localhost:8080/connectors/" --data "url=bot_url"
 ```
 
 * Create your channel
 ```bash
 $ curl -X  POST \
-  --data "slug=YOUR_CHANNEL_SLUG" --data "isActivated=true" --data "type=kik" \
-  --data "apiKey=YOUR_API_KEY" --data "webhook=YOUR_NGROK_URL" --data "userName=YOUR_BOT_NAME" \
+  --data "slug=YOUR_CHANNEL_SLUG" --data "isActivated=true" --data "type=messenger" \
+  --data "apiKey=YOUR_API_KEY" --data "webhook=YOUR_NGROK_URL" --data "token=YOUR_PAGE_TOKEN" \
   "http://localhost:8080/connectors/:connector_id/channels"
 ```
 
