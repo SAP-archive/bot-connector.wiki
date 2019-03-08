@@ -9,7 +9,7 @@ Fill the form with your **App Name** and your **Development Slack Team** name. I
 
 ### Get your credentials
 
-Go to **Settings** > **Basic Information**, scroll down and coy your Client Id and Client Secret available on the _App Credentials_ section.
+Go to **Settings** > **Basic Information**, scroll down and copy your Client Id and Client Secret available in the _App Credentials_ section.
 ![Slack app credentials](https://cdn.recast.ai/man/recast-ai-slack-8.png)
 
 ### Add a new bot user
@@ -17,7 +17,7 @@ Go to **Settings** > **Basic Information**, scroll down and coy your Client Id a
 In the **Bot Users** tab, create a new bot user.
 ![tabs slack app](https://cdn.recast.ai/man/recast-ai-slack-3.png)
 
-Now you can run your Bot Connector locally, and make a request with your **Client ID** and your **Client Secret** available on the _App Credentials_ section.
+Now you can run your Bot Connector locally, and make a request with your **Client ID** and your **Client Secret** available in the _App Credentials_ section.
 
 ### Set the OAuth redirect URL
 
@@ -31,31 +31,31 @@ In the **Interactive Messages** tab, enable and fill the **Request URL** with th
 
 ### Fill the Events redirect URL
 
-In the **Event Subcription** tab, enable and fill the **Request URL** with the **Events URL** of your channel.
+In the **Event Subscription** tab, enable and fill the **Request URL** with the **Events URL** of your channel.
 ![tabs slack app](https://cdn.recast.ai/man/recast-ai-slack-4.png)
-Scroll down to the **Subcribe to Bot Events** section, and enable the following events:
+Scroll down to the **Subscribe to Bot Events** section, and enable the following events:
 * _message.channels_
 * _message.im_
 ![tabs slack app](https://cdn.recast.ai/man/recast-ai-slack-bot-events.png)
 
-## Start your bot in local
+## Start your bot locally
 
-#### Ngrok
+#### ngrok
 
-* Download on your computer the appropriate version of [Ngrok](https://ngrok.com/download)
+* Download on your computer the appropriate version of [ngrok](https://ngrok.com/download)
 * Open a new tab in your terminal:
 ```
 ./ngrok http 8080
 ```
-* Copy past the ``` https://*******ngrok.io``` you get, you will need it for the next step
-* Leave your Ngrok serveur running
+* Copy the ``` https://*******ngrok.io``` you get, you will need it for the next step
+* Leave your ngrok server running
 
 
-## Start Connector in local
+## Start Connector locally
 
 * Clone and install Connector
 ```bash
-$ git clone https://github.com/RecastAI/bot-connector.git
+$ git clone https://github.com/SAPConversationalAI/bot-connector.git
 $ cd bot-connector
 $ yarn install
 $ yarn start-dev
@@ -63,7 +63,7 @@ $ yarn start-dev
 
 * Create your connector
 ```bash
-$ curl -X POST "http://localhost:8080/connectors/" --data "url=connector_url"
+$ curl -X POST "http://localhost:8080/connectors/" --data "url=bot_url"
 ```
 
 * Create your channel
